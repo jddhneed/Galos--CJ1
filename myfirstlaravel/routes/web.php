@@ -3,13 +3,13 @@
 use Illuminate\Support\Facades\Route;
 
 Route::get('/', function () {
-    return view('home');
-    })->name('home');
+    return view('HOME');
+    })->name('HOME');
 
 Route::get('/contact', function () {
-    return view('contact');
-})->name('contact');
+    return view('CONTACT');
+})->name('CONTACT');
 
-route::get('/aboutme', function () {
-    return view('aboutme');
-})->name('aboutme');
+Route::get('/aboutme', function () {
+    return view('ABOUTME');
+})->name('ABOUTME');
